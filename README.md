@@ -27,7 +27,7 @@ Makerchip’s visualization tools were used to inspect:
 - Register file reads and writes
 - ALU operations
 - Branch decisions
-(screenshots/viz.png)
+![CPU Visualization](screenshots/viz.png)
 *(Visualization screenshot from Makerchip VIZ)*
 
 ## 🛠️ Tools & Technologies
